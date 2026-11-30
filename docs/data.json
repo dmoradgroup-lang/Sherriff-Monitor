@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "Hudson:77d93fdcedf8",
+   "county": "Hudson",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "ORLANDO BOLANOS, ET AL.",
+   "summary": "20064526 | 2/4/2027 | 545-547 9TH STREET UNION CITY NJ 07087 | LOANDEPOT.COM, LLC | ORLANDO BOLANOS, ET AL.",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2272651024",
+   "details": "",
+   "map": "",
+   "upset": 1027461.99,
+   "judgment": 951892.36,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-11-30T20:40+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": false
+  },
+  {
    "id": "Hudson:3c6dc21e5209",
    "county": "Hudson",
    "tags": [
@@ -1801,7 +1821,10 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-11-30T16:56+00:00",
- "last_errors": [],
+ "last_run": "2026-11-30T20:44+00:00",
+ "last_errors": [
+  "Morris 4 Brett Court Oakridge NJ 07438: Lake Hopatcong shoreline unavailable: Expecting value: line 1 column 1 (char 0)",
+  "Tax-record lookup failed for 1 of 1 new listings (address format or GIS service problem)"
+ ],
  "excluded_last_run": {}
 }
