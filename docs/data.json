@@ -1821,12 +1821,7 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-01T01:24+00:00",
- "last_errors": [
-  "Morris 1 James Drive Mount Arlington NJ 07856: Lake Hopatcong shoreline unavailable: Expecting value: line 1 column 1 (char 0)",
-  "Morris 1 James Drive Mount Arlington NJ 07856: Lake Hopatcong shoreline unavailable (OpenStreetMap servers unreachable this run)",
-  "Morris 4 Alps Lane Lake Hopatcong NJ 07849: Lake Hopatcong shoreline unavailable (OpenStreetMap servers unreachable this run)",
-  "Morris 4 Alps Lane Lake Hopatcong NJ 07849: Lake Hopatcong shoreline unavailable (OpenStreetMap servers unreachable this run)"
- ],
+ "last_run": "2026-12-01T06:05+00:00",
+ "last_errors": [],
  "excluded_last_run": {}
 }
