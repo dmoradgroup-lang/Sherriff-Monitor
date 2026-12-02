@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "Hudson:29547d52b4d2",
+   "county": "Hudson",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "MIGUEL A. MONDEJA, ET. AL.",
+   "summary": "20064473 | 2/4/2027 | 1717 53RD STREET APT. 13 NORTH BERGEN NJ 07047 | ROCKET MORTGAGE, LLC F/K/A QUICKEN LOANS, LLC | MIGUEL A. MONDEJA, ET. AL.",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2274786000",
+   "details": "",
+   "map": "",
+   "upset": 179956.32,
+   "judgment": 164932.22,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-02T01:43+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": false
+  },
+  {
    "id": "Hudson:8a1aeb5310ae",
    "county": "Hudson",
    "tags": [
@@ -1861,7 +1881,9 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-01T21:50+00:00",
- "last_errors": [],
+ "last_run": "2026-12-02T01:43+00:00",
+ "last_errors": [
+  "Tax-record lookup failed for 1 of 1 new listings (address format or GIS service problem)"
+ ],
  "excluded_last_run": {}
 }
