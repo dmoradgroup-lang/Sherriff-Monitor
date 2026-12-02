@@ -1881,9 +1881,7 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-02T01:43+00:00",
- "last_errors": [
-  "Tax-record lookup failed for 1 of 1 new listings (address format or GIS service problem)"
- ],
+ "last_run": "2026-12-02T05:59+00:00",
+ "last_errors": [],
  "excluded_last_run": {}
 }
