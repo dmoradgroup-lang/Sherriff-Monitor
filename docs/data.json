@@ -1881,9 +1881,7 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-03T10:37+00:00",
- "last_errors": [
-  "Sussex 26 Primrose Lane: Lake Mohawk shoreline unavailable: Expecting value: line 1 column 1 (char 0)"
- ],
+ "last_run": "2026-12-03T13:57+00:00",
+ "last_errors": [],
  "excluded_last_run": {}
 }
