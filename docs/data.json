@@ -1,6 +1,106 @@
 {
  "items": [
   {
+   "id": "Hudson:e746705a93f6",
+   "county": "Hudson",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "KIRKLAND VENTURE 72 LLC AND MOSES SCHWARTZ",
+   "summary": "20064984 | 1/21/2027 | 72 ARLINGTON AVENUE JERSEY CITY NJ 07305 | SPENCER SAVINGS BANK, SLA | KIRKLAND VENTURE 72 LLC AND MOSES SCHWARTZ",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2277894130",
+   "details": "",
+   "map": "",
+   "upset": null,
+   "judgment": 2582659.69,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-03T21:48+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": false
+  },
+  {
+   "id": "Hudson:2036b80d1454",
+   "county": "Hudson",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "ROGELIO OCAMPO; MARIA OCAMPO; RICCARDO OCAMPO; UNITED STATES OF AMERICA",
+   "summary": "20064999 | 1/21/2027 | 1400 NEW YORK AVENUE UNION CITY NJ 07087 | WILMINGTON SAVINGS FUND SOCIETY, FSB, AS TRUSTEE FOR DISCOVERY MORTGAGE LOAN TRUST | ROGELIO OCAMPO; MARIA OCAMPO; RICCARDO OCAMPO; UNITED STATES OF AMERICA",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2277894136",
+   "details": "",
+   "map": "",
+   "upset": 826618.51,
+   "judgment": 763800.14,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-03T21:48+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": false
+  },
+  {
+   "id": "Hudson:19abb5a5d22f",
+   "county": "Hudson",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "DANIELLE LEWIS-MCLAURIN, ET. AL.",
+   "summary": "20065000 | 1/21/2027 | 810 SPINNAKER COURT SECAUCUS NJ 07094 | DEUTSCHE BANK NATIONAL TRUST COMPANY, AS TRUSTEE FOR HOME EQUITY MORTGAGE LOAN ASSET-BACKED TRUST, SERIES INABS 2005-A, HOME EQUITY MORTGAGE LOAN ASSET-BACKED CERTIFICATES, SERIES INABS 2005-A | DANIELLE LEWIS-MCLAURIN, ET. AL.",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2277894142",
+   "details": "",
+   "map": "",
+   "upset": 639302.39,
+   "judgment": 585414.74,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-03T21:48+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": false
+  },
+  {
+   "id": "Hudson:cf8f0796e337",
+   "county": "Hudson",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "MOHAMMAD I. KANAN A/K/A MOHAMAD KANAN AND K&S SUPER STORE, INC., A NEW JERSEY CORPORATION ; WELLS FARGO BANK NA; STATE OF NEW JERSEY",
+   "summary": "20054517 | 2/4/2027 | 821-823 SUMMIT AVENUE UNION CITY NJ 07087 | PARKE BANK | MOHAMMAD I. KANAN A/K/A MOHAMAD KANAN AND K&S SUPER STORE, INC., A NEW JERSEY CORPORATION ; WELLS FARGO BANK NA; STATE OF NEW JERSEY",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2277892925",
+   "details": "",
+   "map": "",
+   "upset": null,
+   "judgment": 790732.8,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-03T21:48+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": false
+  },
+  {
+   "id": "Essex:F-26004994",
+   "county": "Essex",
+   "tags": [
+    "APARTMENT 5+ units (tax class 4C)"
+   ],
+   "address": "802-812 BROADWAY NEWARK NJ 07104",
+   "summary": "F-26004994 | 1/5/2027 | GREYSTONE SERVICING COMPANY, LLC | BOOMERS 810 BROADWAY, LLC; ET AL. | 802-812 BROADWAY NEWARK NJ 07104",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2277929183",
+   "details": "Tax record: class 4C Apartment (5+ units) | 802-812 BROADWAY, NEWARK CITY | owner ? | bldg 5SB | land 163.1X100.1 | 0.37 ac | built ?",
+   "map": "",
+   "upset": 8474603.4,
+   "judgment": null,
+   "est_value": 14024560.42422551,
+   "value_note": "assessed $5,025,000 / 35.8% state ratio",
+   "first_seen": "2026-12-03T21:47+00:00",
+   "emailed": false,
+   "verified": true,
+   "notified_unverified": false
+  },
+  {
    "id": "Hudson:d6d555f8c18b",
    "county": "Hudson",
    "tags": [
@@ -1921,9 +2021,13 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-03T17:54+00:00",
- "last_errors": [],
+ "last_run": "2026-12-03T21:49+00:00",
+ "last_errors": [
+  "Morris 22 Little Doe Run Jefferson NJ 07438: Lake Hopatcong shoreline unavailable: Expecting value: line 1 column 1 (char 0)"
+ ],
  "excluded_last_run": {
-  "Bankruptcy": 1
+  "single condo unit (no tax record)": 1,
+  "upset within $50,000 of value": 1,
+  "Bankruptcy": 2
  }
 }
