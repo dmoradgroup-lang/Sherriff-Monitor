@@ -1,6 +1,46 @@
 {
  "items": [
   {
+   "id": "Hudson:d6d555f8c18b",
+   "county": "Hudson",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "JEFFREY BRADSHAW; STATE OF NEW JERSEY",
+   "summary": "20064483 | 1/7/2027 | 876 KENNEDY BOULEVARD UNIT 4C BAYONNE NJ 07002 | LAKEVIEW LOAN SERVICING, LLC | JEFFREY BRADSHAW; STATE OF NEW JERSEY",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2277632248",
+   "details": "",
+   "map": "",
+   "upset": 307000.0,
+   "judgment": 250434.36,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-03T17:54+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": false
+  },
+  {
+   "id": "Hudson:1cb51e638ef8",
+   "county": "Hudson",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "FRANKLIN MEDINA, ET AL.",
+   "summary": "20064973 | 1/21/2027 | 212-214 65TH STREET WEST NEW YORK NJ 07093 | JPMORGAN CHASE BANK, NATIONAL ASSOCIATION | FRANKLIN MEDINA, ET AL.",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2277632308",
+   "details": "",
+   "map": "",
+   "upset": 665448.24,
+   "judgment": 617022.52,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-03T17:54+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": false
+  },
+  {
    "id": "Hudson:29547d52b4d2",
    "county": "Hudson",
    "tags": [
@@ -1881,7 +1921,9 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-03T13:57+00:00",
+ "last_run": "2026-12-03T17:54+00:00",
  "last_errors": [],
- "excluded_last_run": {}
+ "excluded_last_run": {
+  "Bankruptcy": 1
+ }
 }
