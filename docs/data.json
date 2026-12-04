@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "id": "Hudson:49238d71b1fe",
+   "county": "Hudson",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "LUIS E PEREZ A/K/A LUIS PEREZ A/K/A LOUIS PEREZ; JOSEFINA JIMINEZ A/K/A JOSEPHINA JIMINEZ; STATE OF NEW JERSEY; PAUL ROSENBERG, MD; MEREDITH SCHIERER PA; NATIONAL COLLEGIATE STUDENT LOAN TRUST 2005-2, A DELAWARE STATUATORY TRUST; NATL COLLEGIATE STDN T LN TRST 2; DAVID RAMIREZ; UNITED STATES OF AMERICA",
+   "summary": "20065026 | 1/21/2027 | 78 MADISON AVENUE JERSEY CITY NJ 07304 | DEUTSCHE BANK NATIONAL TRUST COMPANY, AS TRUSTEE FOR MORGAN STANLEY CAPITAL I INC. TRUST 2006-HE2, MORTGAGE PASS-THROUGH CERTIFICATES, SERIES 2006-HE2 | LUIS E PEREZ A/K/A LUIS PEREZ A/K/A LOUIS PEREZ; JOSEFINA JIMINEZ A/K/A JOSEPHINA JIMINEZ; STATE OF NEW JERSEY; PAUL ROSENBERG, MD; MEREDITH SCHIERER PA; NATIONAL COLLEGIATE STUDENT LOAN TRUST 2005-2, A DELAWARE STATUATORY TRUST; NATL COLLEGIATE STDN T LN TRST 2; DAVID RAMIREZ; UNITED STATES OF AMERICA",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2279559157",
+   "details": "",
+   "map": "",
+   "upset": 495000.0,
+   "judgment": 455732.81,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-04T20:45+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": false
+  },
+  {
+   "id": "Hudson:b79bbc7966b7",
+   "county": "Hudson",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "EBENA ARVINGER AND MR. EBENA ARVINGER, HUSBAND OF EBENA ARVINGER",
+   "summary": "20064663 | 2/4/2027 | 1 PARK PLACE KEARNY NJ 07032 | ROCKET MORTGAGE, LLC | EBENA ARVINGER AND MR. EBENA ARVINGER, HUSBAND OF EBENA ARVINGER",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2279559083",
+   "details": "",
+   "map": "",
+   "upset": 532136.0,
+   "judgment": 494538.32,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-04T20:45+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": false
+  },
+  {
+   "id": "Union:CH-26000258",
+   "county": "Union",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "23 FOURTH STREET MAILING ADDRESS : 23 WEST FOURTH STREET NEW PROVIDENCE NJ 07974",
+   "summary": "CH-26000258 | 1/6/2027 | SPENCER SAVINGS BANK, SLA | JOHN GUNTER ERBRECHT AND JULIANA M. TOZZI- ERBRECHT, HIS WIFE | 23 FOURTH STREET MAILING ADDRESS : 23 WEST FOURTH STREET NEW PROVIDENCE NJ 07974",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2279612150",
+   "details": "",
+   "map": "",
+   "upset": 260021.37,
+   "judgment": null,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-04T20:45+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": false
+  },
+  {
    "id": "Hudson:3e8bd1373f4b",
    "county": "Hudson",
    "tags": [
@@ -2041,9 +2101,9 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-04T16:54+00:00",
- "last_errors": [
-  "Morris 22 Little Doe Run Jefferson NJ 07438: Lake Hopatcong shoreline unavailable: Expecting value: line 1 column 1 (char 0)"
- ],
- "excluded_last_run": {}
+ "last_run": "2026-12-04T20:45+00:00",
+ "last_errors": [],
+ "excluded_last_run": {
+  "Bankruptcy": 1
+ }
 }
