@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "Hudson:3e8bd1373f4b",
+   "county": "Hudson",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "JANAY ASHLEY ANDERSON, ET AL.",
+   "summary": "20064145 | 1/7/2027 | 170 NEPTUNE AVENUE JERSEY CITY NJ 07305 | AMERISAVE MORTGAGE CORPORATION | JANAY ASHLEY ANDERSON, ET AL.",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2279267196",
+   "details": "",
+   "map": "",
+   "upset": 577000.0,
+   "judgment": 538708.97,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-04T16:54+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": false
+  },
+  {
    "id": "Hudson:e746705a93f6",
    "county": "Hudson",
    "tags": [
@@ -2021,7 +2041,7 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-04T13:09+00:00",
+ "last_run": "2026-12-04T16:54+00:00",
  "last_errors": [
   "Morris 22 Little Doe Run Jefferson NJ 07438: Lake Hopatcong shoreline unavailable: Expecting value: line 1 column 1 (char 0)"
  ],
