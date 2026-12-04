@@ -2021,13 +2021,9 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-03T21:49+00:00",
+ "last_run": "2026-12-04T02:00+00:00",
  "last_errors": [
   "Morris 22 Little Doe Run Jefferson NJ 07438: Lake Hopatcong shoreline unavailable: Expecting value: line 1 column 1 (char 0)"
  ],
- "excluded_last_run": {
-  "single condo unit (no tax record)": 1,
-  "upset within $50,000 of value": 1,
-  "Bankruptcy": 2
- }
+ "excluded_last_run": {}
 }
