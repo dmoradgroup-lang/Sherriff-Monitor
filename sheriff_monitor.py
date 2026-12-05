@@ -662,22 +662,30 @@ def build_email(items, unverified_count, dash_url):
 
 def send(subject, body, html_body=None):
     user = os.environ["GMAIL_USER"].strip()
-    pw = re.sub(r"[^A-Za-z0-9]", "", os.environ["GMAIL_APP_PASSWORD"])   # drops spaces/hidden characters from copy-paste
+    pw = re.sub(r"[^A-Za-z0-9]", "", os.environ["GMAIL_APP_PASSWORD"])
     print(f"  email login: user has @={'@' in user}, password length={len(pw)} (should be 16)", flush=True)
     msg = EmailMessage()
     msg["From"], msg["To"], msg["Subject"] = user, os.environ["NOTIFY_TO"].strip(), subject
     msg.set_content(body)
     if html_body:
         msg.add_alternative(f"<html><body>{html_body}</body></html>", subtype="html")
-    try:
-        with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as s:
-            s.login(user, pw)
-            s.send_message(msg)
-    except (smtplib.SMTPServerDisconnected, OSError):
-        with smtplib.SMTP("smtp.gmail.com", 587, timeout=30) as s:   # fallback route
-            s.starttls()
-            s.login(user, pw)
-            s.send_message(msg)
+    errs = []
+    for kind in ("ssl465", "starttls587"):
+        try:
+            if kind == "ssl465":
+                with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as s:
+                    s.login(user, pw)
+                    s.send_message(msg)
+            else:
+                with smtplib.SMTP("smtp.gmail.com", 587, timeout=30) as s:
+                    s.starttls()
+                    s.login(user, pw)
+                    s.send_message(msg)
+            return True
+        except Exception as e:
+            errs.append(f"{kind}: {type(e).__name__}: {e}")
+    print("EMAIL FAILED: " + " | ".join(errs), flush=True)
+    return False
 
 def write_dashboard(data, errors, excluded):
     now = now_utc().isoformat(timespec="minutes")
