@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "Hudson:e67dbbce41e9",
+   "county": "Hudson",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "RICCARDO D'IPPOLITO, ET AL.",
+   "summary": "20062887 | 1/7/2027 | 2-4 FULTON STREET UNIT 1B WEEHAWKEN NJ 07086 | DEUTSCHE BANK NATIONAL TRUST COMPANY AS TRUSTEE FOR HS1 ASSET SECURITIZATION CORPORATION 2006-OPT1 MORTGAGE PASS-THROUGH CERTIFICATES, SERIES 2006-OPT1 | RICCARDO D'IPPOLITO, ET AL.",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2285646436",
+   "details": "",
+   "map": "",
+   "upset": 258762.92,
+   "judgment": 232113.55,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-08T09:58+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": false
+  },
+  {
    "id": "Hudson:71c698f56945",
    "county": "Hudson",
    "tags": [
@@ -2141,9 +2161,9 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-07T21:27+00:00",
- "last_errors": [],
- "excluded_last_run": {
-  "Bankruptcy": 3
- }
+ "last_run": "2026-12-08T09:59+00:00",
+ "last_errors": [
+  "Tax-record lookup failed for 1 of 1 new listings (address format or GIS service problem)"
+ ],
+ "excluded_last_run": {}
 }
