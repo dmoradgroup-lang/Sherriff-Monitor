@@ -1,6 +1,86 @@
 {
  "items": [
   {
+   "id": "Hudson:18ba594f1ac5",
+   "county": "Hudson",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "NEW YORK AVENUE JERSEY, LLC; VOLVIE BROWN; ISIDORE BLEIER; STATE OF NEW JERSEY",
+   "summary": "20063967 | 1/7/2027 | 172 NEW YORK AVENUE APT. 1R JERSEY CITY NJ 07307 | U.S. BANK TRUST NATIONAL ASSOCIATION NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE FOR RCF 2 ACQUISITION TRUST | NEW YORK AVENUE JERSEY, LLC; VOLVIE BROWN; ISIDORE BLEIER; STATE OF NEW JERSEY",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286654491",
+   "details": "",
+   "map": "",
+   "upset": 492941.34,
+   "judgment": 453444.64,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-08T23:10+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": true
+  },
+  {
+   "id": "Hudson:b2971937dc16",
+   "county": "Hudson",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "STEPHEN MOGUSU; LORINE A. ALFRED; VELOCITY INVESTMENTS, LLC ASSIGNEE OF GOLDMAN SACHS BANK USA",
+   "summary": "20064478 | 2/4/2027 | 46-48 WASHINGTON PKWY BAYONNE NJ 07002 | PHH ASSET SERVICES LLC | STEPHEN MOGUSU; LORINE A. ALFRED; VELOCITY INVESTMENTS, LLC ASSIGNEE OF GOLDMAN SACHS BANK USA",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286654619",
+   "details": "",
+   "map": "",
+   "upset": 569000.0,
+   "judgment": 522571.77,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-08T23:10+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": true
+  },
+  {
+   "id": "Union:CH-26000894",
+   "county": "Union",
+   "tags": [
+    "INDUSTRIAL (tax class 4B)"
+   ],
+   "address": "230 MARION AVENUE LINDEN NJ 07036",
+   "summary": "CH-26000894 | 1/6/2027 | FAIRPORT ASSET MANAGEMENT II, LLC | 18 COMMERCE LOGISTICS, LLC A/K/A 18 COMMERCE LOGISTICS LLC, AMERICAN JEWELRY TRADING LLC, H.K. FASHION ACCESSORIES LLC, ELI MBAZBAZ, HENRY MBAZBAZ | 230 MARION AVENUE LINDEN NJ 07036",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286664981",
+   "details": "Tax record: class 4B Industrial | 230 MARION AVE, LINDEN CITY | owner ? | bldg CB-1S | land 14380 SF | 0.33 ac | built 1979",
+   "map": "",
+   "upset": 1485714.06,
+   "judgment": null,
+   "est_value": 2724017.4672489087,
+   "value_note": "assessed $623,800 / 22.9% state ratio",
+   "first_seen": "2026-12-08T23:10+00:00",
+   "emailed": true,
+   "verified": true,
+   "notified_unverified": false
+  },
+  {
+   "id": "Union:CH-26002766",
+   "county": "Union",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "846 BAYWAY AVENUE AKA 844-846 BAYWAY AVE ELIZABETH NJ 07202",
+   "summary": "CH-26002766 | 1/6/2027 | TOWD POINT MORTGAGE TRUST 2016-2, U.S. BANK NATIONAL ASSOCIATION AS INDENTURE TRUSTEE | MARIA N. LIMA A/K/A MARIA VEGA; MR. LIMA, SPOUSE OF MARIA N. LIMA A/K/A MARIA VEGA; STATE OF NEW JERSEY | 846 BAYWAY AVENUE AKA 844-846 BAYWAY AVE ELIZABETH NJ 07202",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2286665142",
+   "details": "",
+   "map": "",
+   "upset": 261613.6,
+   "judgment": null,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-08T23:10+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": true
+  },
+  {
    "id": "Hudson:e67dbbce41e9",
    "county": "Hudson",
    "tags": [
@@ -18,7 +98,7 @@
    "first_seen": "2026-12-08T09:58+00:00",
    "emailed": false,
    "verified": false,
-   "notified_unverified": false
+   "notified_unverified": true
   },
   {
    "id": "Hudson:71c698f56945",
@@ -38,7 +118,7 @@
    "first_seen": "2026-12-07T18:09+00:00",
    "emailed": false,
    "verified": false,
-   "notified_unverified": false
+   "notified_unverified": true
   },
   {
    "id": "Hudson:d79fc052a15e",
@@ -58,7 +138,7 @@
    "first_seen": "2026-12-07T18:09+00:00",
    "emailed": false,
    "verified": false,
-   "notified_unverified": false
+   "notified_unverified": true
   },
   {
    "id": "Hudson:49238d71b1fe",
@@ -2161,9 +2241,12 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-08T09:59+00:00",
+ "last_run": "2026-12-08T23:11+00:00",
  "last_errors": [
-  "Tax-record lookup failed for 1 of 1 new listings (address format or GIS service problem)"
+  "Morris 16 Riggs Avenue Ledgewood NJ 07852: Lake Hopatcong shoreline unavailable: Expecting value: line 1 column 1 (char 0)",
+  "Sussex 137 Lakeside Boulevard: Lake Hopatcong shoreline unavailable (OpenStreetMap servers unreachable this run)"
  ],
- "excluded_last_run": {}
+ "excluded_last_run": {},
+ "last_email_attempt": "2026-12-08T23:11+00:00",
+ "last_email_ok": true
 }
