@@ -1,6 +1,86 @@
 {
  "items": [
   {
+   "id": "Hudson:0009ed7e9b9e",
+   "county": "Hudson",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "JENNIFER SENA",
+   "summary": "20063878 | 12/9/2026 | 79 WEST 14TH STREET BAYONNE NJ 07002 | SANTANDER BANK, N.A. | JENNIFER SENA",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288580532",
+   "details": "",
+   "map": "",
+   "upset": 279948.08,
+   "judgment": 256891.95,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-10T02:29+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": false
+  },
+  {
+   "id": "Hudson:a6ca151a38ab",
+   "county": "Hudson",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "INDIRA V. GAMEZ; UNITED STATES OF AMERICA",
+   "summary": "20063600 | 1/7/2027 | 603 18TH STREET UNION CITY NJ 07087 | NEWREZ LLC D/B/A SHELLPOINT MORTGAGE SERVICING | INDIRA V. GAMEZ; UNITED STATES OF AMERICA",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288580469",
+   "details": "",
+   "map": "",
+   "upset": 450895.2,
+   "judgment": 402596.69,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-10T02:29+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": false
+  },
+  {
+   "id": "Hudson:0faa415c72a5",
+   "county": "Hudson",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "DEBRA MARIE HENDON, HER HEIRS, DEVISEES AND PERSONAL REPRESENTATIVES 1-5 AND HIS, HERS, THEIR OR ANY OF THEIR SUCCESSORS IN RIGHT, TITLE AND INTEREST; MR. HENDON, HUSBAND OF DEBRA MARIE HENDON; UNITED STATES OF AMERICA AND STATE OF NEW JERSEY",
+   "summary": "20063880 | 1/21/2027 | 95 ORIENT AVENUE JERSEY CITY NJ 07305 | SANTANDER BANK, N.A. | DEBRA MARIE HENDON, HER HEIRS, DEVISEES AND PERSONAL REPRESENTATIVES 1-5 AND HIS, HERS, THEIR OR ANY OF THEIR SUCCESSORS IN RIGHT, TITLE AND INTEREST; MR. HENDON, HUSBAND OF DEBRA MARIE HENDON; UNITED STATES OF AMERICA AND STATE OF NEW JERSEY",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288580535",
+   "details": "",
+   "map": "",
+   "upset": 7.0,
+   "judgment": 20194.06,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-10T02:29+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": false
+  },
+  {
+   "id": "Essex:F-26005301",
+   "county": "Essex",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "31 1/2-34 EMMET ST NEWARK NJ 07114",
+   "summary": "F-26005301 | 1/19/2027 | WILMINGTON SAVINGS FUND SOCIETY, FSB, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS TRUSTEE OF J.P. MORGAN MORTGAGE TRUST 2025-NQM4 | CARLOS GUTIERREZ HERNANDEZ A/K/A CARLOS HERNANDEZ; ET. AL. | 31 1/2-34 EMMET ST NEWARK NJ 07114",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2288613786",
+   "details": "",
+   "map": "",
+   "upset": 360987.0,
+   "judgment": 188.0,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-10T02:28+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": false
+  },
+  {
    "id": "Hudson:18ba594f1ac5",
    "county": "Hudson",
    "tags": [
@@ -2241,12 +2321,15 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-09T09:57+00:00",
+ "last_run": "2026-12-10T02:30+00:00",
  "last_errors": [
-  "Morris 16 Riggs Avenue Ledgewood NJ 07852: Lake Hopatcong shoreline unavailable: HTTPSConnectionPool(host='lz4.overpass-api.de', port=443): Read timed out. (read timeout=100)",
+  "Morris 627 Dorothy Lane Landing NJ 07850: Lake Hopatcong shoreline unavailable: Expecting value: line 1 column 1 (char 0)",
+  "Morris 16 Riggs Avenue Ledgewood NJ 07852: Lake Hopatcong shoreline unavailable (OpenStreetMap servers unreachable this run)",
   "Sussex 137 Lakeside Boulevard: Lake Hopatcong shoreline unavailable (OpenStreetMap servers unreachable this run)"
  ],
- "excluded_last_run": {},
+ "excluded_last_run": {
+  "Bankruptcy": 1
+ },
  "last_email_attempt": "2026-12-08T23:11+00:00",
  "last_email_ok": true
 }
