@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "Hudson:501ece8e1c0c",
+   "county": "Hudson",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "TYRELL O'NEAL; ZENITA WASHINGTON; STATE OF NEW JERSEY; UNITED STATES OF AMERICA",
+   "summary": "20063277 | 2/18/2027 | 29 KENSINGTON AVENUE JERSEY CITY NJ 07304 | CITIBANK N.A., not in its individual capacity, but solely as owner trustee of the New Residential Mortgage Loan Trust 2019-5 | TYRELL O'NEAL; ZENITA WASHINGTON; STATE OF NEW JERSEY; UNITED STATES OF AMERICA",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2289796428",
+   "details": "",
+   "map": "",
+   "upset": 166873.74,
+   "judgment": 163904.36,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-10T19:16+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": false
+  },
+  {
    "id": "Hudson:0009ed7e9b9e",
    "county": "Hudson",
    "tags": [
@@ -2321,9 +2341,9 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-10T02:30+00:00",
+ "last_run": "2026-12-10T19:19+00:00",
  "last_errors": [
-  "Morris 627 Dorothy Lane Landing NJ 07850: Lake Hopatcong shoreline unavailable: Expecting value: line 1 column 1 (char 0)",
+  "Morris 627 Dorothy Lane Landing NJ 07850: Lake Hopatcong shoreline unavailable: HTTPSConnectionPool(host='lz4.overpass-api.de', port=443): Read timed out. (read timeout=100)",
   "Morris 16 Riggs Avenue Ledgewood NJ 07852: Lake Hopatcong shoreline unavailable (OpenStreetMap servers unreachable this run)",
   "Sussex 137 Lakeside Boulevard: Lake Hopatcong shoreline unavailable (OpenStreetMap servers unreachable this run)"
  ],
