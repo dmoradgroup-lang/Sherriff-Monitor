@@ -2341,15 +2341,13 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-10T19:19+00:00",
+ "last_run": "2026-12-11T09:59+00:00",
  "last_errors": [
-  "Morris 627 Dorothy Lane Landing NJ 07850: Lake Hopatcong shoreline unavailable: HTTPSConnectionPool(host='lz4.overpass-api.de', port=443): Read timed out. (read timeout=100)",
+  "Morris 627 Dorothy Lane Landing NJ 07850: Lake Hopatcong shoreline unavailable: Expecting value: line 1 column 1 (char 0)",
   "Morris 16 Riggs Avenue Ledgewood NJ 07852: Lake Hopatcong shoreline unavailable (OpenStreetMap servers unreachable this run)",
   "Sussex 137 Lakeside Boulevard: Lake Hopatcong shoreline unavailable (OpenStreetMap servers unreachable this run)"
  ],
- "excluded_last_run": {
-  "Bankruptcy": 1
- },
+ "excluded_last_run": {},
  "last_email_attempt": "2026-12-08T23:11+00:00",
  "last_email_ok": true
 }
