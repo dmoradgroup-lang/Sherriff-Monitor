@@ -2341,13 +2341,8 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-12T23:44+00:00",
- "last_errors": [
-  "Morris 627 Dorothy Lane Landing NJ 07850: Lake Hopatcong shoreline unavailable: HTTPSConnectionPool(host='lz4.overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError(\"HTTPSConnection(host='lz4.overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-  "Morris 16 Riggs Avenue Ledgewood NJ 07852: Lake Hopatcong shoreline unavailable (OpenStreetMap servers unreachable this run)",
-  "Morris 66 Oneida Avenue Roxbury NJ 07850: Lake Hopatcong shoreline unavailable (OpenStreetMap servers unreachable this run)",
-  "Sussex 137 Lakeside Boulevard: Lake Hopatcong shoreline unavailable (OpenStreetMap servers unreachable this run)"
- ],
+ "last_run": "2026-12-13T11:53+00:00",
+ "last_errors": [],
  "excluded_last_run": {},
  "last_email_attempt": "2026-12-08T23:11+00:00",
  "last_email_ok": true
