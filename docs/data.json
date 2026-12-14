@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "Passaic:F-26002089",
+   "county": "Passaic",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "200 Lexington Avenue Paterson NJ 07502",
+   "summary": "F-26002089 | 4/13/2027 | U.S. BANK TRUST NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE FOR RCAF ACQUISITION TRUST | DENISE L. BROWN AKA DENISE BROWN ET ALS | 200 Lexington Avenue Paterson NJ 07502",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296583315",
+   "details": "",
+   "map": "",
+   "upset": 166503.96,
+   "judgment": null,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-14T20:28+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": false
+  },
+  {
    "id": "Hudson:501ece8e1c0c",
    "county": "Hudson",
    "tags": [
@@ -2341,7 +2361,7 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-14T03:21+00:00",
+ "last_run": "2026-12-14T20:28+00:00",
  "last_errors": [],
  "excluded_last_run": {},
  "last_email_attempt": "2026-12-08T23:11+00:00",
