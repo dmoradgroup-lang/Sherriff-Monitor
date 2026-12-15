@@ -2361,9 +2361,11 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-14T20:28+00:00",
+ "last_run": "2026-12-15T18:32+00:00",
  "last_errors": [],
- "excluded_last_run": {},
+ "excluded_last_run": {
+  "upset within $50,000 of value": 1
+ },
  "last_email_attempt": "2026-12-08T23:11+00:00",
  "last_email_ok": true
 }
