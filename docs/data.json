@@ -2361,10 +2361,12 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-15T18:32+00:00",
- "last_errors": [],
+ "last_run": "2026-12-16T09:07+00:00",
+ "last_errors": [
+  "Tax-record lookup failed for 1 of 1 new listings (address format or GIS service problem)"
+ ],
  "excluded_last_run": {
-  "upset within $50,000 of value": 1
+  "Bankruptcy": 1
  },
  "last_email_attempt": "2026-12-08T23:11+00:00",
  "last_email_ok": true
