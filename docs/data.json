@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "Essex:F-26005405",
+   "county": "Essex",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "9 SAYRES PL WEST ORANGE NJ 07052",
+   "summary": "F-26005405 | 2/2/2027 | PENNYMAC LOAN SERVICES, LLC | GILLIAN LEWIS, ET. ALS. | 9 SAYRES PL WEST ORANGE NJ 07052",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2300072439",
+   "details": "",
+   "map": "",
+   "upset": 451902.01,
+   "judgment": null,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-16T20:49+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": false
+  },
+  {
    "id": "Passaic:F-26002089",
    "county": "Passaic",
    "tags": [
@@ -2361,13 +2381,9 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-16T09:07+00:00",
- "last_errors": [
-  "Tax-record lookup failed for 1 of 1 new listings (address format or GIS service problem)"
- ],
- "excluded_last_run": {
-  "Bankruptcy": 1
- },
+ "last_run": "2026-12-16T20:49+00:00",
+ "last_errors": [],
+ "excluded_last_run": {},
  "last_email_attempt": "2026-12-08T23:11+00:00",
  "last_email_ok": true
 }
