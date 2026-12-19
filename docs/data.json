@@ -2401,10 +2401,8 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-19T04:01+00:00",
- "last_errors": [
-  "Could not open the details page for 18 listing(s); they will be retried next run"
- ],
+ "last_run": "2026-12-19T09:57+00:00",
+ "last_errors": [],
  "excluded_last_run": {},
  "last_email_attempt": "2026-12-17T14:53+00:00",
  "last_email_ok": true
