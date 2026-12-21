@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "id": "Hudson:ae0123386a22",
+   "county": "Hudson",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "JEFFREY BRADSHAW; STATE OF NEW JERSEY",
+   "summary": "20064483 | 2/4/2027 | 876 KENNEDY BOULEVARD UNIT 4C BAYONNE NJ 07002 | LAKEVIEW LOAN SERVICING, LLC | JEFFREY BRADSHAW; STATE OF NEW JERSEY",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2308365192",
+   "details": "",
+   "map": "",
+   "upset": 307000.0,
+   "judgment": 250434.36,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-21T17:37+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": true
+  },
+  {
+   "id": "Hudson:17c53bb7c991",
+   "county": "Hudson",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "NILESH AGASHIWALA A/K/A NILESH J. AGASHIWALA; RIVERVIEW GARDENS CONDOMINIUM ASSOCIATION, INC. BANK OF AMERICA, N.A.",
+   "summary": "20065211 | 2/4/2027 | 130 RIVERVIEW COURT SECAUCUS NJ 07094 | LOANCARE, LLC | NILESH AGASHIWALA A/K/A NILESH J. AGASHIWALA; RIVERVIEW GARDENS CONDOMINIUM ASSOCIATION, INC. BANK OF AMERICA, N.A.",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2308365304",
+   "details": "",
+   "map": "",
+   "upset": 389351.76,
+   "judgment": 295866.55,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-21T17:37+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": true
+  },
+  {
+   "id": "Union:CH-26001595",
+   "county": "Union",
+   "tags": [
+    "APARTMENT 5+ units (tax class 4C)"
+   ],
+   "address": "69-79 WEST MAIN STREET RAHWAY NJ 07065",
+   "summary": "CH-26001595 | 1/20/2027 | WILMINGTON SAVINGS FUND SOCIETY, FSB, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE FOR VERUS SECURITIZATION TRUST 2024-INV1 | 69-79 WEST MAIN ST LLC; SHIMON WEISS; UNKNOWN OCCUPANTS #1-10 N/K/A LANA GUBBERD, 3RD FLOOR TENANT; UNKNOWN OCCUPANTS #-10 N/K/A JOSE (LAST NAME REFUSED), 2ND FLOOR TENNANT | 69-79 WEST MAIN STREET RAHWAY NJ 07065",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2308407500",
+   "details": "Tax record: class 4C Apartment (5+ units) | 69-79 W MAIN ST, RAHWAY CITY | owner ? | bldg A-F & STORE | land 85X80 | 0.16 ac | built 1870",
+   "map": "",
+   "upset": 1628921.79,
+   "judgment": null,
+   "est_value": 1790273.556231003,
+   "value_note": "assessed $471,200 / 26.3% state ratio",
+   "first_seen": "2026-12-21T17:37+00:00",
+   "emailed": true,
+   "verified": true,
+   "notified_unverified": false
+  },
+  {
    "id": "Bergen:F-26003480",
    "county": "Bergen",
    "tags": [
@@ -2401,9 +2461,9 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-21T04:11+00:00",
+ "last_run": "2026-12-21T17:37+00:00",
  "last_errors": [],
  "excluded_last_run": {},
- "last_email_attempt": "2026-12-17T14:53+00:00",
+ "last_email_attempt": "2026-12-21T17:37+00:00",
  "last_email_ok": true
 }
