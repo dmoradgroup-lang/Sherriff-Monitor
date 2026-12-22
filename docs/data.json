@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "Hudson:a42af3ce4ea8",
+   "county": "Hudson",
+   "tags": [
+    "Type unknown - no tax record found (check manually)"
+   ],
+   "address": "MATTIE O. WARREN-SIMMONS",
+   "summary": "20064925 | 3/4/2027 | 111 OAK STREET JERSEY CITY NJ 07304 | U.S. BANK TRUST NATIONAL ASSOCIATION, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE FOR RCF 2 ACQUISITION TRUST | MATTIE O. WARREN-SIMMONS",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2308956118",
+   "details": "",
+   "map": "",
+   "upset": 289233.85,
+   "judgment": 268687.25,
+   "est_value": null,
+   "value_note": "no tax record",
+   "first_seen": "2026-12-22T01:58+00:00",
+   "emailed": false,
+   "verified": false,
+   "notified_unverified": false
+  },
+  {
    "id": "Hudson:b164623e2e82",
    "county": "Hudson",
    "tags": [
@@ -2501,11 +2521,11 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-21T18:38+00:00",
- "last_errors": [],
- "excluded_last_run": {
-  "Bankruptcy": 1
- },
+ "last_run": "2026-12-22T01:58+00:00",
+ "last_errors": [
+  "Tax-record lookup failed for 1 of 1 new listings (address format or GIS service problem)"
+ ],
+ "excluded_last_run": {},
  "last_email_attempt": "2026-12-21T17:37+00:00",
  "last_email_ok": true
 }
