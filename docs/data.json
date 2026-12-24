@@ -18,7 +18,7 @@
    "first_seen": "2026-12-23T23:57+00:00",
    "emailed": false,
    "verified": false,
-   "notified_unverified": false
+   "notified_unverified": true
   },
   {
    "id": "Hudson:faf399aec344",
@@ -38,7 +38,7 @@
    "first_seen": "2026-12-23T23:57+00:00",
    "emailed": false,
    "verified": false,
-   "notified_unverified": false
+   "notified_unverified": true
   },
   {
    "id": "Morris:1aca1f7592e0",
@@ -56,7 +56,7 @@
    "est_value": 411319.564874665,
    "value_note": "assessed $260,900 / 63.4% state ratio",
    "first_seen": "2026-12-23T23:57+00:00",
-   "emailed": false,
+   "emailed": true,
    "verified": true,
    "notified_unverified": false
   },
@@ -2601,9 +2601,9 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-24T05:26+00:00",
+ "last_run": "2026-12-24T15:26+00:00",
  "last_errors": [],
  "excluded_last_run": {},
- "last_email_attempt": "2026-12-23T18:41+00:00",
+ "last_email_attempt": "2026-12-24T15:26+00:00",
  "last_email_ok": true
 }
