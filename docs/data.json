@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "id": "Morris:75f0ebfecf5a",
+   "county": "Morris",
+   "tags": [
+    "1-4 FAMILY residential (tax class 2)"
+   ],
+   "address": "7 Sherwood Court Randolph NJ 07869",
+   "summary": "26001657 | 2/4/2027 | MCLP ASSET COMPANY, INC. | MARK CLEVETT AND BETH CLEVETT, HUSBAND AND WIFE, et al. | 7 Sherwood Court Randolph NJ 07869",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2320832047",
+   "details": "Tax record: class 2 Residential (1-4 family) | 7 SHERWOOD CT, RANDOLPH TWP | owner ? | built 2004",
+   "map": "",
+   "upset": 910000.0,
+   "judgment": null,
+   "est_value": 1053574.161947038,
+   "value_note": "assessed $688,300 / 65.3% state ratio",
+   "first_seen": "2026-12-28T18:35+00:00",
+   "emailed": true,
+   "verified": true,
+   "notified_unverified": false
+  },
+  {
    "id": "Essex:F-26005474",
    "county": "Essex",
    "tags": [
@@ -2621,9 +2641,11 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-28T04:52+00:00",
+ "last_run": "2026-12-28T18:35+00:00",
  "last_errors": [],
- "excluded_last_run": {},
- "last_email_attempt": "2026-12-25T15:29+00:00",
+ "excluded_last_run": {
+  "Bankruptcy": 1
+ },
+ "last_email_attempt": "2026-12-28T18:35+00:00",
  "last_email_ok": true
 }
