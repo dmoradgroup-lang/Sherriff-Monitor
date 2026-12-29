@@ -2641,11 +2641,9 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-28T18:35+00:00",
+ "last_run": "2026-12-29T02:46+00:00",
  "last_errors": [],
- "excluded_last_run": {
-  "Bankruptcy": 1
- },
+ "excluded_last_run": {},
  "last_email_attempt": "2026-12-28T18:35+00:00",
  "last_email_ok": true
 }
