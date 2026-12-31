@@ -1,6 +1,46 @@
 {
  "items": [
   {
+   "id": "Morris:41e92a4f19f6",
+   "county": "Morris",
+   "tags": [
+    "1-4 FAMILY residential (tax class 2)"
+   ],
+   "address": "62 Dacotah Avenue Rockaway NJ 07866",
+   "summary": "26001768 | 2/4/2027 | PLANET HOME LENDING, LLC | CHRISTOPHER E. HENRY A/K/A CHRISTOPHER HENRY; UNITED STATES OF AMERICA ON BEHALF OF THE SECRETARY OF HOUSING AND URBAN DEVELOPMENT; CHRISTINA M. OCCHIUTO; THE PORT AUTHORITY OF NEW YORK AND NEW JERSEY | 62 Dacotah Avenue Rockaway NJ 07866",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2324855225",
+   "details": "Tax record: class 2 Residential (1-4 family) | 62 DACOTAH AVE, ROCKAWAY TWP | owner ? | built 1965",
+   "map": "",
+   "upset": 457000.0,
+   "judgment": null,
+   "est_value": 574172.4098971868,
+   "value_note": "assessed $508,200 / 88.5% state ratio",
+   "first_seen": "2026-12-31T00:54+00:00",
+   "emailed": false,
+   "verified": true,
+   "notified_unverified": false
+  },
+  {
+   "id": "Morris:7ae8b1cf199d",
+   "county": "Morris",
+   "tags": [
+    "1-4 FAMILY residential (tax class 2)"
+   ],
+   "address": "183 Flanders Netcong Road Flanders NJ 07836",
+   "summary": "26001945 | 3/18/2027 | TRUMAN 2021 SC9 TITLE TRUST, | WILLIAM A. ROMANO; et al., | 183 Flanders Netcong Road Flanders NJ 07836",
+   "link": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2324855264",
+   "details": "Tax record: class 2 Residential (1-4 family) | 183 FLANDERS-NETCONG RD, MOUNT OLIVE TWP | owner ? | built 1967",
+   "map": "",
+   "upset": 264383.37,
+   "judgment": null,
+   "est_value": 436477.1385186435,
+   "value_note": "assessed $258,700 / 59.3% state ratio",
+   "first_seen": "2026-12-31T00:54+00:00",
+   "emailed": false,
+   "verified": true,
+   "notified_unverified": false
+  },
+  {
    "id": "Hudson:ef825a09e179",
    "county": "Hudson",
    "tags": [
@@ -2741,10 +2781,12 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-30T19:03+00:00",
- "last_errors": [],
+ "last_run": "2026-12-31T00:54+00:00",
+ "last_errors": [
+  "Morris 25 1st Street Roxbury NJ 07847: Lake Hopatcong shoreline unavailable: Expecting value: line 1 column 1 (char 0)"
+ ],
  "excluded_last_run": {
-  "upset within $50,000 of value": 1
+  "Bankruptcy": 1
  },
  "last_email_attempt": "2026-12-30T19:03+00:00",
  "last_email_ok": true
