@@ -16,7 +16,7 @@
    "est_value": 574172.4098971868,
    "value_note": "assessed $508,200 / 88.5% state ratio",
    "first_seen": "2026-12-31T00:54+00:00",
-   "emailed": false,
+   "emailed": true,
    "verified": true,
    "notified_unverified": false
   },
@@ -36,7 +36,7 @@
    "est_value": 436477.1385186435,
    "value_note": "assessed $258,700 / 59.3% state ratio",
    "first_seen": "2026-12-31T00:54+00:00",
-   "emailed": false,
+   "emailed": true,
    "verified": true,
    "notified_unverified": false
   },
@@ -2781,11 +2781,11 @@
    "notified_unverified": true
   }
  ],
- "last_run": "2026-12-31T11:57+00:00",
+ "last_run": "2026-12-31T19:38+00:00",
  "last_errors": [
   "Morris 25 1st Street Roxbury NJ 07847: Lake Hopatcong shoreline unavailable: Expecting value: line 1 column 1 (char 0)"
  ],
  "excluded_last_run": {},
- "last_email_attempt": "2026-12-30T19:03+00:00",
+ "last_email_attempt": "2026-12-31T19:38+00:00",
  "last_email_ok": true
 }
